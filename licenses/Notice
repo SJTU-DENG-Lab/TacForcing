@@ -1,0 +1,46 @@
+Gemma is provided under and subject to the Gemma Terms of Use found at gemma.ai/resources/terms
+
+TacForcing checkpoint modifications
+------------------------------------
+
+The TacForcing authors modified Physical Intelligence's π0.5 Base weights.
+They fine-tuned the PaliGemma vision-language backbone and action expert on
+UniVTAC demonstrations and integrated a task-specific FTP-1 tactile encoder
+for streaming action generation.
+
+This modification notice applies to every parameter shard and its associated
+Orbax metadata under the following paths in the TacForcing model release.
+
+    insert_hole/params/
+    insert_tube/params/
+    lift_bottle/params/
+    lift_can/params/
+    pull_out_key/params/
+    put_bottle_in_shelf/params/
+
+The corresponding assets/norm_stats.json files contain task-specific
+normalization statistics computed for TacForcing.
+
+Sources and notices
+-------------------
+
+π0.5 Base was released by Physical Intelligence through openpi.
+https://github.com/Physical-Intelligence/openpi#base-models
+gs://openpi-assets/checkpoints/pi05_base/params
+
+The PaliGemma-derived parameters are subject to the Gemma Terms of Use,
+including the binding use restrictions in Section 3.2. See LICENSE_GEMMA.txt
+and licenses/GEMMA_PROHIBITED_USE.txt. The official policy is available at
+https://gemma.ai/resources/prohibited-use/
+
+The following notice is also retained from the terms supplied by openpi
+in licenses/OPENPI_GEMMA_2024.txt.
+
+Gemma is provided under and subject to the Gemma Terms of Use found at ai.google.dev/gemma/terms
+
+The Gemma and SigLIP implementations adapt work by the Big Vision Authors,
+copyright 2024, via openpi. The Apache License, Version 2.0, for the openpi
+code is included in licenses/OPENPI_LICENSE.txt.
+
+The tactile encoder was initialized from the FTP-1 authors' UniVTAC weights.
+https://huggingface.co/MJJJJ1064/ftp1_univtac_finetune

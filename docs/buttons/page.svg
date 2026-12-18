@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="134" height="46" viewBox="0 0 134 46" role="img" aria-label="Page">
+  <title>Page</title>
+  <style>
+    rect {fill:#F7F9FD;stroke:#CED8E8}
+    g {stroke:#146E72}
+    text {fill:#192840;font:600 16px -apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif}
+    @media(prefers-color-scheme:dark) {
+      rect {fill:#192434;stroke:#40536F}
+      g {stroke:#89D8CF}
+      text {fill:#EEF4FF}
+    }
+  </style>
+  <rect x="3" y="2.5" width="128" height="41" rx="20.5"/>
+  <g fill="none" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" transform="translate(31 12.5) scale(.875)">
+    <circle cx="12" cy="12" r="9.2"/><ellipse cx="12" cy="12" rx="4.1" ry="9.2"/><path d="M3.2 9h17.6M3.2 15h17.6"/>
+  </g>
+  <text x="60" y="28.5">Page</text>
+</svg>

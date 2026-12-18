@@ -1,0 +1,49 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tacforcing"
+version = "0.1.0"
+description = "Two-stage visuotactile action generation for UniVTAC"
+readme = "README.md"
+requires-python = ">=3.11,<3.12"
+license = "Apache-2.0"
+license-files = ["LICENSE", "licenses/*.txt", "licenses/Notice"]
+dependencies = [
+    "augmax==0.4.1",
+    "einops==0.8.1",
+    "flax==0.10.2",
+    "jax[cuda12]==0.5.3",
+    "numpy==1.26.4",
+    "ml-dtypes==0.4.1",
+    "scipy==1.15.3",
+    "optax==0.2.4",
+    "orbax-checkpoint==0.11.13",
+    "PyYAML==6.0.2",
+    "sentencepiece==0.2.0",
+    "tensorstore==0.1.74",
+]
+
+[project.optional-dependencies]
+train = [
+    "av==17.0.0",
+    "datasets==3.6.0",
+    "h5py==3.13.0",
+    "huggingface-hub==0.32.3",
+    "lerobot @ git+https://github.com/huggingface/lerobot.git@0cf864870cf29f4738d3ade893e6fd13fbd7cdb5",
+    "opencv-python-headless==4.11.0.86",
+    "Pillow==11.2.1",
+    "pyarrow==20.0.0",
+    "safetensors==0.5.3",
+    "torch==2.7.1",
+    "torchcodec==0.4.0",
+    "torchvision==0.22.1",
+]
+
+[tool.setuptools.packages.find]
+include = ["tacforcing*"]
+
+[tool.ruff]
+line-length = 110
+target-version = "py311"

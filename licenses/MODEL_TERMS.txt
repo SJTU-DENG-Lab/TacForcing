@@ -1,0 +1,38 @@
+TacForcing checkpoint terms
+============================
+
+These terms apply to the six TacForcing checkpoints for UniVTAC. The
+TacForcing authors fine-tuned π0.5 Base, which includes Google's PaliGemma.
+The accompanying Notice identifies the source and the modified files.
+
+PaliGemma and Gemma model derivatives
+------------------------------------
+
+Use and distribution of the PaliGemma-derived weights are subject to the
+Gemma Terms of Use in LICENSE_GEMMA.txt. Section 3.2 of those terms, including
+the Gemma Prohibited Use Policy, is incorporated by reference as a binding
+condition of use and distribution. You must comply with applicable laws and
+regulations and must not use the covered weights for prohibited purposes.
+
+The enclosed Gemma Terms of Use are dated April 1, 2026. A copy of the
+Gemma Prohibited Use Policy is in licenses/GEMMA_PROHIBITED_USE.txt.
+Google's official terms and policy are available at
+https://gemma.ai/resources/terms/
+https://gemma.ai/resources/prohibited-use/
+
+When redistributing covered weights, follow Section 3.1 of the Gemma Terms
+of Use. Give recipients a copy of the agreement, make the use restrictions
+binding in downstream agreements, and notify recipients of those restrictions.
+Prominently identify your changes to any files you modify. Include the required
+Notice text file with any distribution other than through a Hosted Service.
+
+Other upstream materials
+------------------------
+
+Physical Intelligence's openpi code is licensed under Apache-2.0. A copy is
+in licenses/OPENPI_LICENSE.txt. The February 21, 2024 Gemma terms distributed
+with openpi are preserved in licenses/OPENPI_GEMMA_2024.txt for reference.
+
+The Apache-2.0 license for the code does not grant rights to all model
+weights. Third-party components, including FTP-1, remain subject to their
+respective terms. This document grants no additional rights to those components.

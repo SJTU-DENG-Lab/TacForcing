@@ -1,0 +1,11 @@
+start_seed: 1000000
+episodes: 100
+decimation: 2
+save_frequency: 2
+video_frequency: 2
+random_texture: false
+observations:
+  camera: [rgb]
+  tactile: [rgb, rgb_marker, marker, depth, pose]
+  embodiment: [joint, ee]
+  actor: true
