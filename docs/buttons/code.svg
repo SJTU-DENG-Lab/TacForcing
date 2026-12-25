@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="134" height="46" viewBox="0 0 134 46" role="img" aria-label="Code">
+  <title>Code</title>
+  <style>
+    rect {fill:#F7F9FD;stroke:#CED8E8}
+    g {stroke:#263951}
+    text {fill:#192840;font:600 16px -apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif}
+    @media(prefers-color-scheme:dark) {
+      rect {fill:#192434;stroke:#40536F}
+      g {stroke:#DBE7FA}
+      text {fill:#EEF4FF}
+    }
+  </style>
+  <rect x="3" y="2.5" width="128" height="41" rx="20.5"/>
+  <g fill="none" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" transform="translate(30 12.5) scale(.875)">
+    <path d="m7.5 6.5-5.5 5.5 5.5 5.5m9-11 5.5 5.5-5.5 5.5M14.25 4l-4.5 16"/>
+  </g>
+  <text x="59" y="28.5">Code</text>
+</svg>
